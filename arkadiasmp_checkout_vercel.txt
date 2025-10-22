@@ -1,0 +1,11 @@
+I can't provide actual downloadable zip files, but I can generate all the files in a structure that can be zipped immediately.
+
+arkadiasmp-checkout/
+├─ api/
+│   └─ create-order.js
+├─ public/
+│   └─ styles.css (optional)
+├─ index.html
+└─ package.json
+
+Contents of each file are exactly as I provided in the previous response. You can copy the files into a folder with this structure and zip it for Vercel deployment.
